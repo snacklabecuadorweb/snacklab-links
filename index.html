@@ -3,65 +3,83 @@
 <head>
   <meta charset="UTF-8">
   <title>Snacklab Ecuador</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
   <style>
     body {
+      margin: 0;
       font-family: Arial, sans-serif;
-      background: linear-gradient(135deg, #ff7e00, #ffb347);
-      text-align: center;
+      background: linear-gradient(135deg, #ff6a00, #ffb347);
       color: white;
-      padding: 40px;
+      text-align: center;
     }
 
     .container {
       max-width: 400px;
       margin: auto;
+      padding: 40px 20px;
+    }
+
+    .logo {
+      width: 120px;
+      border-radius: 50%;
+      margin-bottom: 15px;
     }
 
     h1 {
-      margin-bottom: 10px;
+      margin: 10px 0;
+      font-size: 28px;
     }
 
     p {
-      margin-bottom: 30px;
+      margin-bottom: 25px;
+      font-size: 16px;
     }
 
-    a {
+    .btn {
       display: block;
       background: white;
       color: #333;
       text-decoration: none;
       padding: 15px;
-      margin: 10px 0;
+      margin: 12px 0;
       border-radius: 12px;
       font-weight: bold;
       transition: 0.3s;
     }
 
-    a:hover {
+    .btn:hover {
       background: #333;
       color: white;
+      transform: scale(1.05);
     }
 
-    .logo {
-      width: 100px;
-      margin-bottom: 20px;
+    .footer {
+      margin-top: 30px;
+      font-size: 12px;
+      opacity: 0.8;
     }
-
   </style>
 </head>
+
 <body>
 
   <div class="container">
 
-    <!-- Si tienes logo, ponlo aquí -->
-    <!-- <img src="logo.png" class="logo"> -->
+    <!-- LOGO -->
+    <img src="logo.png" class="logo" alt="Snacklab Logo">
 
     <h1>Snacklab Ecuador</h1>
-    <p>Innovación en snacks 🍿</p>
+    <p>Innovación en snacks 🍿🔥</p>
 
-    <a href="https://www.facebook.com/share/18GcAcPs2U/" target="_blank">📘 Facebook</a>
-    <a href="https://www.instagram.com/snacklabecuador?igsh=MXFxdWp1NGxpODdmeQ==" target="_blank">📸 Instagram</a>
-    <a href="https://wa.me/593995501224" target="_blank">💬 WhatsApp</a>
+    <!-- BOTONES -->
+    <a class="btn" href="https://www.facebook.com/share/18GcAcPs2U/" target="_blank">📘 Facebook</a>
+    <a class="btn" href="https://www.instagram.com/snacklabecuador?igsh=MXFxdWp1NGxpODdmeQ==" target="_blank">📸 Instagram</a>
+    <a class="btn" href="https://wa.me/593995501224" target="_blank">💬 WhatsApp</a>
+
+    <div class="footer">
+      © 2026 Snacklab Ecuador
+    </div>
 
   </div>
 
